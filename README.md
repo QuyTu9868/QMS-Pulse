@@ -6,8 +6,8 @@ Built for the QMS Builder Program. Live on **QMS testnet (chain ID 19480)**.
 
 | | |
 |---|---|
-| Cover contract | `0x5Df83783cEdD925eaBA9cf9E8AcAe0acd99cAdc7` |
-| Test token (pUSDC) | `0xb9D20116d1f388c7Df7f916f9f06F1ad5D929b9a` |
+| Cover contract | `0x146211243f6381565b6c57dA9dD03a547295BA3A` |
+| Test token (pUSDC) | `0x20C623ae1dA4C32d096443097A6d523c1B2caf60` |
 | Demo video | [`video/qms-pulse-demo.mp4`](video/qms-pulse-demo.mp4) (script in [`video/script.md`](video/script.md)) |
 
 ## The problem
@@ -46,7 +46,7 @@ The browser rebuilds each header from `eth_getBlockByNumber` and checks its hash
 - **Block timestamps are written by the block producer**, and the QMS team runs all miners on the testnet today. A producer can bend a timestamp by roughly 15 seconds, and could also stall blocks on purpose. That is why the main markets pay only above 60 seconds, far past that skew. Inviting the chain operator to fund the pot would turn the product into a public uptime commitment.
 - Doubling the payout is a fair deal only when stalls are common: the 60 s markets rarely pay (about 9 percent of hours), the 40 s demo market pays often.
 - The test token is free and unlimited on purpose. It is not USDC and has no value.
-- The testnet resets in early December 2026; the contracts will be redeployed.
+- Redeployed on QMS Testnet 2 (6 Dec 2026). The demo video shows the Testnet 1 contract (0x5Df8...Adc7).
 
 ## Repository layout
 
@@ -73,8 +73,8 @@ Requirements: Node 20+, [Foundry](https://book.getfoundry.sh), a browser wallet.
 # Web app against QMS testnet
 cd web
 npm install
-echo "NEXT_PUBLIC_COVER_ADDRESS=0x5Df83783cEdD925eaBA9cf9E8AcAe0acd99cAdc7" > .env.local
-echo "NEXT_PUBLIC_USDC_ADDRESS=0xb9D20116d1f388c7Df7f916f9f06F1ad5D929b9a" >> .env.local
+echo "NEXT_PUBLIC_COVER_ADDRESS=0x146211243f6381565b6c57dA9dD03a547295BA3A" > .env.local
+echo "NEXT_PUBLIC_USDC_ADDRESS=0x20C623ae1dA4C32d096443097A6d523c1B2caf60" >> .env.local
 npm run dev            # http://localhost:3000
 ```
 

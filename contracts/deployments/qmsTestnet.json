@@ -1,15 +1,15 @@
 {
   "network": "QMS Testnet",
   "chainId": 19480,
-  "cover": "0x5Df83783cEdD925eaBA9cf9E8AcAe0acd99cAdc7",
-  "token": "0xb9D20116d1f388c7Df7f916f9f06F1ad5D929b9a",
+  "cover": "0x146211243f6381565b6c57dA9dD03a547295BA3A",
+  "token": "0x20C623ae1dA4C32d096443097A6d523c1B2caf60",
   "owner": "0x5aCB457616578fD84D114746da8c47FAA182cA43",
-  "coverToken": "0xb9D20116d1f388c7Df7f916f9f06F1ad5D929b9a",
+  "coverToken": "0x20C623ae1dA4C32d096443097A6d523c1B2caf60",
   "minStake": 0.1,
   "maxStake": 1,
   "markets": 3,
   "pot": 5,
   "deployerBalance": 95,
-  "deployTx": "0x8252a63564f95b0cb20c56acf2622621ede583e4555970c64a699477a445e31e",
-  "date": "2026-11-14T07:04:01.328Z"
+  "deployTx": "0xbf37444a3d455179f63b516d66a70a7bc0115bceb79f418926d0a777221b4f8a",
+  "date": "2026-12-06T02:21:04.216Z"
 }

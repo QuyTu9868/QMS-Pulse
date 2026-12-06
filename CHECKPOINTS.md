@@ -123,3 +123,10 @@ dApp cũ (chợ bài toán tối ưu) đã cất ở `_archive/optimization-mark
 - Phần 1 (1:35): dữ liệu và contract THẬT trên QMS testnet, chỉ đọc. Phần 2 (1:55): luồng đầy đủ (kết nối ví, mua gói, chain kẹt, đòi tiền, faucet) trên bản sao chain chạy trong máy, vì chain thật không kẹt theo ý được. Phần 2 có ghi rõ ở thẻ đầu phần. Khi nộp phải nói rõ điều này.
 - Quay lại video khi cần (ví dụ sau khi deploy lại): `web/scripts/record-demo.js` (part1 cần web chạy với `NEXT_PUBLIC_DEV_SKIP_GUARD=1` và cấu hình QMS; part2 cần hardhat node, seed-local, miner-local và web với cấu hình local; rồi `assemble`). Sau khi quay phần 2 phải khôi phục `web/.env.local` về địa chỉ QMS (copy từ `.env.production.local`).
 - Còn chạy nền: `contracts/scripts/real-claim.js` (thử đòi tiền thật trên QMS qua EIP-2935).
+
+## Testnet 2 redeploy (6/12/2026)
+
+- Testnet 1 reset, contract cũ mất. Deploy lại cùng code.
+- Token pUSDC: `0x20C623ae1dA4C32d096443097A6d523c1B2caf60`
+- SlowBlockCover: `0x146211243f6381565b6c57dA9dD03a547295BA3A`, tx `0xbf37444a3d455179f63b516d66a70a7bc0115bceb79f418926d0a777221b4f8a`
+- 3 market, pot 5 pUSDC. Video demo vẫn là contract Testnet 1.

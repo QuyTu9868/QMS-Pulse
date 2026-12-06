@@ -22,7 +22,7 @@ export const COVER_ADDRESS = (process.env.NEXT_PUBLIC_COVER_ADDRESS || "") as Ad
 
 // Token test pUSDC của riêng QMS Pulse (6 số lẻ, có faucet), KHÔNG phải USDC của QWAP. Chạy local thì dùng TestUSDC giả lập.
 export const USDC_ADDRESS = (process.env.NEXT_PUBLIC_USDC_ADDRESS ||
-  "0xb9D20116d1f388c7Df7f916f9f06F1ad5D929b9a") as Address;
+  "0x20C623ae1dA4C32d096443097A6d523c1B2caf60") as Address;
 
 export const USDC_DECIMALS = 6;
 
